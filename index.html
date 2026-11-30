@@ -85,16 +85,16 @@ a{color:inherit}
 .w-right{clip-path:polygon(100% 0,calc(100% - var(--d)) var(--d),calc(100% - var(--d)) calc(100% - var(--d)),100% 100%);background:var(--wl)}
 .w-bot{clip-path:polygon(0 100%,100% 100%,calc(100% - var(--d)) calc(100% - var(--d)),var(--d) calc(100% - var(--d)));background:var(--fl)}
 .inside .bw{inset:var(--d);background:var(--bw);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:5cqi 6cqi;gap:0}
-.inside .bw>*{margin:0}.inside .bw .ico{margin-bottom:3.5cqi}.inside .bw .g-line{margin-top:2cqi}.inside .bw .g-btn{margin-top:4.5cqi}
+.inside .bw>*{margin:0}.inside .bw .ico{margin-bottom:2.5cqi;flex:none}.inside .bw{overflow:hidden}.inside .bw .g-line{margin-top:2cqi}.inside .bw .g-btn{margin-top:4cqi;flex:none}
 .glow{mix-blend-mode:screen;pointer-events:none;opacity:0;
   background:radial-gradient(40% 22% at 50% 0%,rgba(255,215,200,.75),transparent 70%),radial-gradient(55% 45% at 50% 50%,rgba(246,170,190,.3),transparent 70%),radial-gradient(60% 18% at 50% 100%,rgba(255,190,170,.5),transparent 70%);
   box-shadow:inset 0 0 0 1.5px rgba(246,190,205,.75)}
 .open .glow{opacity:1}
 .opening .glow{animation:bulbOn 1s .25s both}
 @keyframes bulbOn{0%{opacity:0}20%{opacity:.6}35%{opacity:.25}55%{opacity:1}100%{opacity:1}}
-.ico{width:20cqi;height:20cqi;color:var(--ic);filter:drop-shadow(0 0 7px var(--ig))}
+.ico{width:15cqi;height:15cqi;color:var(--ic);filter:drop-shadow(0 0 7px var(--ig))}
 .g-title{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700;color:var(--tx);font-size:clamp(11px,7.6cqi,17px);overflow-wrap:anywhere;line-height:1.15}
-.g-line{font-size:clamp(10px,6cqi,14px);color:var(--ln);line-height:1.3}
+.g-line{font-size:clamp(10px,5.6cqi,14px);color:var(--ln);line-height:1.28}
 @container (max-width:150px){.g-line{display:none}}
 .g-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--bb);color:var(--bt);text-decoration:none;font-weight:700;
   font-size:clamp(11px,6.2cqi,14px);line-height:1.2;padding:clamp(6px,3.2cqi,10px) clamp(12px,7cqi,18px);border-radius:8px;max-width:100%;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.18)}
@@ -392,7 +392,7 @@ const GIFTS=[
  {t:"Decision Making Content Creator",l:"Create content that helps people decide.",b:"Grab it for $3",u:"https://www.jessicapinili.com/offers/XYNK7E4j",i:"sparkle"},
  {t:"5-Minute Belief Breaker",l:"Break a limiting belief in 5 minutes.",b:"Get it free",u:"https://www.jessicapinili.com/offers/kmuqabzo",i:"snowflake"},
  {t:"Seen in Seasons Training",l:"A live training on a 3-season business operating system.",b:"Grab it <s>$47</s>$29",u:"https://www.jessicapinili.com/offers/HLdwGoF2",i:"tree"},
- {t:"The CEO GPS",l:"Find the part of your business to work on next.",b:"Grab it for $9",u:"#",i:"bauble"},
+ {t:"The CEO GPS",l:"Find the part of your business to work on next in your own step-by-step dashboard.",b:"Grab it for $9",u:"https://www.jessicapinili.com/offers/TdWgLL2M/checkout",i:"bauble"},
  {t:"Success Archetype Quiz",l:"Find your success archetype.",b:"Get it free",u:"#",i:"candy"},
  {t:"3 Sales Mindset Audios",l:"3 audios for your sales mindset.",b:"Grab it for $11",u:"#",i:"bell"},
  {t:"Gift to choose",l:"Coming soon.",b:"Coming soon",u:"#",i:"gift"},
