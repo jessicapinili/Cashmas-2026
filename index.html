@@ -344,10 +344,10 @@ a{color:inherit}
 <script>
 /* Draft only: shows the calendar as it'll look on day 5 so you can click a door open.
    Set to null before going live. ?day=4 in the link still overrides this. */
-const DEMO_DAY=13;
+const DEMO_DAY=null;
 
 const GIFTS=[
- {t:"The Hook Book",l:"25 plug and play hooks for whatever you sell.",b:"Get it free",u:"#",i:"gift"},
+ {t:"The Hook Book",l:"25 plug and play hooks for whatever you sell.",b:"Get it free",u:"https://www.jessicapinili.com/offers/kLy2GQ6i",i:"gift"},
  {t:"The CEO GPS",l:"Find the part of your business to work on next.",b:"Grab it for $9",u:"#",i:"star"},
  {t:"IG Story to Sell Sequence",l:"A story sequence that sells.",b:"Get it free",u:"#",i:"bell"},
  {t:"Decision Making Content Creator",l:"Create content that helps people decide.",b:"Grab it for $11",u:"#",i:"sparkle"},
@@ -406,7 +406,7 @@ function build(){
     const el=document.createElement("div");
     el.className="cell t"+f.s+" "+state;el.style.zIndex=20-n;
     el.innerHTML=`<div class="inside"><div class="w-top"></div><div class="w-left"></div><div class="w-right"></div><div class="w-bot"></div>
-      <div class="bw">${svgI(g.i)}<div class="g-title rise">${g.t}</div><div class="g-line rise">${g.l}</div><a class="g-btn rise" href="${g.u}">${g.b}</a></div><div class="glow"></div></div>
+      <div class="bw">${svgI(g.i)}<div class="g-title rise">${g.t}</div><div class="g-line rise">${g.l}</div><a class="g-btn rise" href="${g.u}" target="_blank" rel="noopener">${g.b}</a></div><div class="glow"></div></div>
       <div class="door"><div class="cast"></div><div class="face s${f.s}">${f.html}<div class="date">${n===t?"Today":"Dec "+n}</div><div class="shade"></div></div><div class="back s${f.s}"></div></div>
       <div class="lockveil"></div><div class="lock">${LOCK}</div><div class="tag">Open today’s door</div>`;
     el.querySelector(".door").addEventListener("click",()=>tap(el,n));
